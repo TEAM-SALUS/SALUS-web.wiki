@@ -1,4 +1,4 @@
-# SPRINT PLANNING MEETING 0
+# SPRINT PLANING MEETING 0
 
 ### Evidencia 1 - 17/04 al 26/04: 
 ### Publicar en tarea la planilla de relevamiento de continuidad de su proyecto. 
@@ -21,5 +21,27 @@ No
 - Unificar la lógica del proyecto Turnero web a la venta de la subscripción SALUS.
 - Vincular ambas aplicaciones.
 - Hostear las aplicaciones.
+
+Sprint 0 Planing Meeting 11-04-2024
+https://youtu.be/_1B2KKHhCV8
+
+Sprint 0 Planing Meeting 0 parte II
+https://youtu.be/NTt-FxhJ70g
+
+Sprint 0 Planing Meeting 0 parte III
+https://youtu.be/Ukym8wZ-97k
+
+Sprint 0 Planing Meeting 0 parte IV
+https://youtu.be/hG4TduK0LjU
+
+Sprint 0 Planing Meeting 0 parte V
+https://youtu.be/1r-FG4ivfwk
+
+Sprint 0 Planing Meeting 0 parte VI
+https://youtu.be/yxCOyY0YmuY
+
+
+
+
 
 
