@@ -28,19 +28,19 @@ No
 Sprint 0 Planing Meeting 11-04-2024
 https://youtu.be/_1B2KKHhCV8
 
-Sprint 0 Planing Meeting 0 parte II
+Sprint 0 Planing Meeting 0 parte II 12-04-2024
 https://youtu.be/NTt-FxhJ70g
 
-Sprint 0 Planing Meeting 0 parte III
+Sprint 0 Planing Meeting 0 parte III 13-04-2024
 https://youtu.be/Ukym8wZ-97k
 
-Sprint 0 Planing Meeting 0 parte IV
+Sprint 0 Planing Meeting 0 parte IV 14-04-2024
 https://youtu.be/hG4TduK0LjU
 
-Sprint 0 Planing Meeting 0 parte V
+Sprint 0 Planing Meeting 0 parte V 16-04-2024
 https://youtu.be/1r-FG4ivfwk
 
-Sprint 0 Planing Meeting 0 parte VI
+Sprint 0 Planing Meeting 0 parte VI 17-04-2024
 https://youtu.be/yxCOyY0YmuY
 
 
