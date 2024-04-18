@@ -4,6 +4,9 @@
 ### Publicar en tarea la planilla de relevamiento de continuidad de su proyecto. 
 ### Análisis inicial de estado del mismo e informar como serán los avances. Recuperación de GitHub.
 
+***
+
+
 ¿Sigue funcional?
 Si
 
