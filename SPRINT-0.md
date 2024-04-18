@@ -25,7 +25,7 @@ No
 - Vincular ambas aplicaciones.
 - Hostear las aplicaciones.
 
-Sprint 0 Planing Meeting 11-04-2024
+Sprint 0 Planing Meeting
 https://youtu.be/_1B2KKHhCV8
 
 Sprint 0 Planing Meeting 0 parte II 12-04-2024
