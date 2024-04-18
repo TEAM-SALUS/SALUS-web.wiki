@@ -64,6 +64,7 @@ https://youtu.be/yxCOyY0YmuY
 
 ***
 
-APLICACIÓN WEB
+### Planilla para las historias de usuario
+https://docs.google.com/spreadsheets/d/1tSp1_VFNtFPLOkDP8vWhJKgrnXaKVOgo/edit#gid=1746160461
 
-- 
+### IEEE830
