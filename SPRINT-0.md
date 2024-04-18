@@ -6,15 +6,27 @@
 
 ***
 
+SCRUM TEAM
+
+Scrum Master 
+- Ian Vázquez
+
+Developer Team
+- Joselo 
+
+
+***
+
+
 
 ¿Sigue funcional?
-Si
+- Si
 
 ¿Se carga en el servidor?
-Si
+- Si
 
 Vinculación con la app móvil
-No
+- No
 
 ¿Qué funcionalidad como mejora se podrían agregar?
 
@@ -24,6 +36,12 @@ No
 - Unificar la lógica del proyecto Turnero web a la venta de la subscripción SALUS.
 - Vincular ambas aplicaciones.
 - Hostear las aplicaciones.
+- Revisar accesibilidad.
+
+¿Se realizaron pruebas de funcionamiento?
+- No. Se deben testear algunas vistas de la página web
+
+
 
 Sprint 0 Planing Meeting
 https://youtu.be/_1B2KKHhCV8
@@ -44,7 +62,8 @@ Sprint 0 Planing Meeting 0 parte VI
 https://youtu.be/yxCOyY0YmuY
 
 
+***
 
+APLICACIÓN WEB
 
-
-
+- 
