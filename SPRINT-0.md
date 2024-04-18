@@ -12,7 +12,7 @@ Scrum Master
 - Ian Vázquez
 
 Developer Team
-- Joselo 
+- Esteban Joselo Orellano - JEOrellano
 
 
 ***
