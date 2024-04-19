@@ -68,3 +68,14 @@ https://youtu.be/yxCOyY0YmuY
 https://docs.google.com/spreadsheets/d/1tSp1_VFNtFPLOkDP8vWhJKgrnXaKVOgo/edit#gid=1746160461
 
 ### IEEE830
+
+
+
+***
+
+## APLICACIÓN WEB
+
+Tienda e-commerce con productos y/o servicios (mínimo 5, fotos, descripción, botón de compra.)
+Registro, login y CRUD funcional de usuario y productos y/o servicios.
+Revisar enunciado del [Módulo programador Web](https://acceso.ispc.edu.ar/mod/book/view.php?id=47053) 
+Agregar un componente para direccionar a la APP o en su defecto, informativo de las prestaciones de la misma en un potencial que estuviese en Play Store/Apple Store
