@@ -83,3 +83,5 @@ Agregar un componente para direccionar a la APP o en su defecto, informativo de 
 
 21-04-2024
 En agregado a esta ceremonia se concerto que Gonzalo proponga una lista de historias de usuarios y tareas para web y mobil para ser analizadas en la semana
+
+![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/c7de1f35-88f3-403d-a491-184bbd8094f6)
