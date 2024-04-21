@@ -79,3 +79,7 @@ Tienda e-commerce con productos y/o servicios (mínimo 5, fotos, descripción, b
 Registro, login y CRUD funcional de usuario y productos y/o servicios.
 Revisar enunciado del [Módulo programador Web](https://acceso.ispc.edu.ar/mod/book/view.php?id=47053) 
 Agregar un componente para direccionar a la APP o en su defecto, informativo de las prestaciones de la misma en un potencial que estuviese en Play Store/Apple Store
+
+
+21-04-2024
+En agregado a esta ceremonia se concerto que Gonzalo proponga una lista de historias de usuarios y tareas para web y mobil para ser analizadas en la semana
