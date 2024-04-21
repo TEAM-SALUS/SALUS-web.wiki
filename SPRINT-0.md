@@ -9,7 +9,7 @@
 SCRUM TEAM
 
 Scrum Master 
-- Ian Vázquez
+- Ian Vázquez - iannv
 
 Developer Team
 - Esteban Joselo Orellano - JEOrellano
