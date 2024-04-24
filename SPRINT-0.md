@@ -43,22 +43,22 @@ Vinculación con la app móvil
 
 
 
-Sprint 0 Planing Meeting
+* Sprint 0 Planing Meeting
 https://youtu.be/_1B2KKHhCV8
 
-Sprint 0 Planing Meeting 0 parte II
+* Sprint 0 Planing Meeting 0 parte II
 https://youtu.be/NTt-FxhJ70g
 
-Sprint 0 Planing Meeting 0 parte III
+* Sprint 0 Planing Meeting 0 parte III
 https://youtu.be/Ukym8wZ-97k
 
-Sprint 0 Planing Meeting 0 parte IV
+* Sprint 0 Planing Meeting 0 parte IV
 https://youtu.be/hG4TduK0LjU
 
-Sprint 0 Planing Meeting 0 parte V
+* Sprint 0 Planing Meeting 0 parte V
 https://youtu.be/1r-FG4ivfwk
 
-Sprint 0 Planing Meeting 0 parte VI
+* Sprint 0 Planing Meeting 0 parte VI
 https://youtu.be/yxCOyY0YmuY
 
 21-04-2024
