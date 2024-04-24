@@ -6,6 +6,8 @@ Los usuarios podrán registrarse para reservar turnos, visualizar los turnos asi
 
 Por otra parte, los profesionales de la salud podrán acceder al historial médico de cada uno de sus pacientes de manera eficiente, realizar ediciones en la documentación y cancelar turnos asignados con la tranquilidad de que el paciente será informado de la cancelación en forma automática por medio del sistema.
 
+***
+
 ## Lenguajes y tecnologías utilizadas en el desarrollo front-end:
 > * HTML
 > * CSS
@@ -19,15 +21,17 @@ Por otra parte, los profesionales de la salud podrán acceder al historial médi
 > * MySQL
 > * Django
 
+***
+
 ## Scrum Master
-> * Ian Vázquez
+* Ian Vázquez
 ## Development team
-> * Alejandro Benítez
-> * Ángel Pablo Sebastián Sánchez Tejeda
-> * Esteban Joselo Orellano
-> * Félix Sebastián Olima Quinteros
-> * Gonzalo Ezequiel Alvarado
-> * Isaias Rubén Ramos
-> * Melani Elizabeth Quiroga López
-> * Rosana Quispe
-> * Verónica Elena Nievas Guardia
+* Alejandro Benítez
+* Ángel Pablo Sebastián Sánchez Tejeda
+* Esteban Joselo Orellano
+* Félix Sebastián Olima Quinteros
+* Gonzalo Ezequiel Alvarado
+* Isaias Rubén Ramos
+* Melani Elizabeth Quiroga López
+* Rosana Quispe
+* Verónica Elena Nievas Guardia
