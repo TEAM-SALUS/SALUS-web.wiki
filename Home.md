@@ -13,6 +13,7 @@ Por otra parte, los profesionales de la salud podrán acceder al historial médi
 > * CSS
 > * JavaScript
 > * Bootstrap
+> * TypeScript
 > * Angular
 
 ## Lenguajes y tecnologías utilizadas en el desarrollo back-end:
