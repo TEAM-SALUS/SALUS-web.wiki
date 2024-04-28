@@ -61,10 +61,15 @@ https://youtu.be/1r-FG4ivfwk
 * Sprint 0 Planing Meeting 0 parte VI
 https://youtu.be/yxCOyY0YmuY
 
-21-04-2024
-En agregado a esta ceremonia se concerto que Gonzalo proponga una lista de historias de usuarios y tareas para web y mobil para ser analizadas en la semana
+**21-04-2024**
+En agregado a esta ceremonia se concertó proponer una lista de historias de usuarios y tareas para web y mobil para ser analizadas en la semana
 
 ![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/c7de1f35-88f3-403d-a491-184bbd8094f6)
+
+**28-04-2024**
+Terminamos de plantear la tabla SERVICIOS
+![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/4469e1c0-cf96-4956-8694-2b9f3f958d29)
+
 
 ***
 
