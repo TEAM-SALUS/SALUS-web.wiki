@@ -42,6 +42,7 @@ Vinculación con la app móvil
 - No. Se deben testear algunas vistas de la página web
 
 
+***
 
 * Sprint 0 Planing Meeting
 https://youtu.be/_1B2KKHhCV8
@@ -61,13 +62,18 @@ https://youtu.be/1r-FG4ivfwk
 * Sprint 0 Planing Meeting 0 parte VI
 https://youtu.be/yxCOyY0YmuY
 
-**21-04-2024**
-En agregado a esta ceremonia se concertó proponer una lista de historias de usuarios y tareas para web y mobil para ser analizadas en la semana
 
+**18-04-2024**
+Sprint planing Meeting
+![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/ba47e681-00a9-4eee-9a9a-45ba74368740)
+
+
+**21-04-2024**
+En agregado a esta ceremonia se concertó proponer una lista de historias de usuarios y tareas para web y mobile para ser analizadas en la semana
 ![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/c7de1f35-88f3-403d-a491-184bbd8094f6)
 
 **28-04-2024**
-Terminamos de plantear la tabla SERVICIOS
+En esta ceremonia, terminamos de plantear la tabla SERVICIOS
 ![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/4469e1c0-cf96-4956-8694-2b9f3f958d29)
 
 
