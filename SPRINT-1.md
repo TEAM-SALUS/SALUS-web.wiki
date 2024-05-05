@@ -16,3 +16,9 @@ Rearmado del proyecto
 
 poyecto: proyectoSalus24
 app: SalusEcommerce
+
+
+DATOS BD
+
+![Nombre y password de base de dato](https://github.com/TEAM-SALUS/SALUS-web/assets/106833817/f2a34609-d517-4c7a-8ab3-5ad2847894b3)
+
