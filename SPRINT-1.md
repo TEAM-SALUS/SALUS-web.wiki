@@ -25,3 +25,10 @@ DATOS BD
 * comandaos varios Django https://drive.google.com/file/d/1ocJKEDXDc4WDHcYCEfZ_LZ48vucoGfv2/view?usp=sharing
 * compartir Django + virtualenv + github https://docs.google.com/presentation/d/1wiR1V12IyT_IES0UIjRfMTtOebXc-o0U/edit?usp=sharing&ouid=103080206594161748528&rtpof=true&sd=true
 
+
+## Sprint 1 Daily 1 2024-05-02 
+* Daily 1 Sprint 1 Parte I 02-05-2024 https://youtu.be/DXy_DNAAUsQ?si=VbhNHZLxfTeDM3o_
+* Daily 1 Sprint 1 Parte II https://youtu.be/sPGaI_AEOpI
+* Daily 1 Sprint 1 Parte III https://youtu.be/jaoawzJfo8o
+
+
