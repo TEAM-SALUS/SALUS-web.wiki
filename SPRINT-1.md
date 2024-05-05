@@ -14,7 +14,7 @@ Rearmado del proyecto
 'HOST': 'localhost',
 'PORT': '3306',
 
-poyecto: proyectoSalus24
+proyecto: proyectoSalus24
 app: SalusEcommerce
 
 
