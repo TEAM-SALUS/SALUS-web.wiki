@@ -90,6 +90,15 @@ REVIEW Y RETROSPECTIVE SPRINT 0
 ### Planilla para las historias de usuario
 https://docs.google.com/spreadsheets/d/1tSp1_VFNtFPLOkDP8vWhJKgrnXaKVOgo/edit#gid=1746160461
 
+### Sprint Retrospective
+
+## Devolución Sprint 0
+![image](https://drive.google.com/file/d/1S9Z4ewmipW1qEZwrQ0-8b0psp2yPqxmg/view?usp=drive_link)
+
+## Rúbrica Sprint 0
+![image](https://drive.google.com/file/d/1m4TJXHLf9pmi7NkLcR-Z9eE-hXhrpVM1/view?usp=drive_link)
+
+
 ### IEEE830
 
 
