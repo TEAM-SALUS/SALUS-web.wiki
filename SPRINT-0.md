@@ -90,13 +90,14 @@ REVIEW Y RETROSPECTIVE SPRINT 0
 ### Planilla para las historias de usuario
 https://docs.google.com/spreadsheets/d/1tSp1_VFNtFPLOkDP8vWhJKgrnXaKVOgo/edit#gid=1746160461
 
-### Sprint Retrospective
+## Sprint Retrospective
 
-## Devolución Sprint 0
-![image](https://drive.google.com/file/d/1S9Z4ewmipW1qEZwrQ0-8b0psp2yPqxmg/view?usp=drive_link)
+### Devolución Sprint 0
+![image](https://github.com/TEAM-SALUS/SALUS-web/assets/89554174/d1968818-e0e4-418e-86f0-598eb2d50b05)
 
-## Rúbrica Sprint 0
-![image](https://drive.google.com/file/d/1m4TJXHLf9pmi7NkLcR-Z9eE-hXhrpVM1/view?usp=drive_link)
+### Rúbrica Sprint 0
+![image](https://github.com/TEAM-SALUS/SALUS-web/assets/89554174/24f5542d-c9b1-4b06-ac12-299f31f9fdcc)
+
 
 
 ### IEEE830
