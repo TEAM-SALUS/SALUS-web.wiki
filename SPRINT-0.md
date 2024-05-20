@@ -98,3 +98,7 @@ Registro, login y CRUD funcional de usuario y productos y/o servicios.
 Revisar enunciado del [Módulo programador Web](https://acceso.ispc.edu.ar/mod/book/view.php?id=47053) 
 Agregar un componente para direccionar a la APP o en su defecto, informativo de las prestaciones de la misma en un potencial que estuviese en Play Store/Apple Store
 
+
+REVIEW Y RETROSPECTIVE SPRINT 0
+![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/ee6375fe-d9e8-467c-b3a4-d5244016d53a)
+
