@@ -81,7 +81,7 @@ En esta ceremonia, terminamos de plantear la tabla SERVICIOS
 
 
 
-##REVIEW Y RETROSPECTIVE SPRINT 0
+## REVIEW Y RETROSPECTIVE SPRINT 0
 ![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/ee6375fe-d9e8-467c-b3a4-d5244016d53a)
 
 
