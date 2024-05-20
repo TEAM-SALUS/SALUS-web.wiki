@@ -81,7 +81,7 @@ En esta ceremonia, terminamos de plantear la tabla SERVICIOS
 
 
 
-REVIEW Y RETROSPECTIVE SPRINT 0
+##REVIEW Y RETROSPECTIVE SPRINT 0
 ![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/ee6375fe-d9e8-467c-b3a4-d5244016d53a)
 
 
@@ -90,12 +90,11 @@ REVIEW Y RETROSPECTIVE SPRINT 0
 ### Planilla para las historias de usuario
 https://docs.google.com/spreadsheets/d/1tSp1_VFNtFPLOkDP8vWhJKgrnXaKVOgo/edit#gid=1746160461
 
-## Sprint Retrospective
-
-### Devolución Sprint 0
-![image](https://github.com/TEAM-SALUS/SALUS-web/assets/89554174/d1968818-e0e4-418e-86f0-598eb2d50b05)
 
 ### Rúbrica Sprint 0
+![image](https://github.com/TEAM-SALUS/SALUS-web/assets/89554174/d1968818-e0e4-418e-86f0-598eb2d50b05)
+
+### Devolución Sprint 0
 ![image](https://github.com/TEAM-SALUS/SALUS-web/assets/89554174/24f5542d-c9b1-4b06-ac12-299f31f9fdcc)
 
 
