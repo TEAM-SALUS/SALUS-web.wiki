@@ -36,7 +36,7 @@ DATOS BD
 
 
 ***
-## Sprint Retrospective
+## Sprint 1 Retrospective
 ![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/d95644d3-55d8-463a-a808-e8582b8332b0)
 
 
