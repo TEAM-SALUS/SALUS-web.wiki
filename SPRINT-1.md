@@ -35,3 +35,8 @@ DATOS BD
 * Daily 1 Sprint 1 Parte III https://youtu.be/jaoawzJfo8o
 
 
+***
+## Sprint Retrospective
+![image](https://github.com/TEAM-SALUS/SALUS-web/assets/93283777/d95644d3-55d8-463a-a808-e8582b8332b0)
+
+
